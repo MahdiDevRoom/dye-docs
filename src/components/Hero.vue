@@ -12,7 +12,7 @@
 <template>
   <section class="hero">
     <div class="logo">
-      <Logo brackets="var(--outline)" />
+      <Logo bg="var(--inverse-surface-light)" mark="var(--on-inverse-surface-light)" brackets="var(--outline)" />
       <Text class="title" variant="display"> Style your terminal output with Dye. </Text>
     </div>
 
@@ -113,7 +113,7 @@
       justify-content: start;
       padding: 32px;
       gap: 32px;
-      color: var(--primary);
+      color: var(--outline);
 
       mask-image: linear-gradient(#000, transparent);
 
